@@ -1,0 +1,4 @@
+# Immich Wiki
+
+## Installation
+
